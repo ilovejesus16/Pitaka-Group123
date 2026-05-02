@@ -1,16 +1,42 @@
-# pitakafinal
+Pitaka App
 
-A new Flutter project.
+Description
 
-## Getting Started
+Pitaka is a mobile app designed to manage bills, expenses, and financial tracking efficiently.
 
-This project is a starting point for a Flutter application.
+// Features
+Add and manage bills
+Categorize expenses
+Clean and simple UI
+Real-time updates
+Billing Reminders
+Monitor Daily/Weekly/Monthly/Yearly Expenses
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+Flutter 
+Firebase 
+
+
+Group 123
+This project was developed collaboratively by:
+
+1. Kenneth Mariano
+2. Renshyl B. Dela Cruz
+3. Elmer Roces
+
+How to Run
+
+1. Clone the repo:
+
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   ```
+2. Open in VS Code
+3. Run the project
+
+
+
+For academic purposes only.
+CO69 - C070
