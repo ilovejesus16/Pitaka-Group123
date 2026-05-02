@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "148125462943",
+    "project_id": "pitaka-app-d1942",
+    "storage_bucket": "pitaka-app-d1942.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:148125462943:android:f0cc5c3ccc3621ebb84daa",
+        "android_client_info": {
+          "package_name": "com.example.pitakafinal"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFBnGZg9G7hemEhyWlwrv0ll2m2jfPDzU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
